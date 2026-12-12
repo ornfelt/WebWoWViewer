@@ -64,13 +64,13 @@ PowerShell use `$env:code_root_dir`. Always quote paths: the C# path contains a 
 
 | What | Path | Access |
 | --- | --- | --- |
-| WebWoWViewer repository (both branches) | `$code_root_dir/Code2/Wow/tools/WebWoWViewer` | read / write |
-| C# app my_web_wow | `$code_root_dir/Code2/Wow/tools/my_wow/c#/my_web_wow/my_web_wow` | read only |
-| C# shared code (protocol, navigation, logging) | `$code_root_dir/Code2/Wow/tools/my_wow/c#/my_web_wow/WowShared` | read only |
-| C# GLSL shaders (`<name>_vs.glsl`, `<name>_fs.glsl`) | `$code_root_dir/Code2/Wow/tools/my_wow/my_web_wow_shaders/glsl` | read only |
-| Notes next to the shaders (e.g. `sky_fs_notes.md`) | `$code_root_dir/Code2/Wow/tools/my_wow/my_web_wow_shaders` | read only |
+| WebWoWViewer repository (both branches) | `$code_root_dir/dev/wow/WebWoWViewer` | read / write |
+| C# app my_web_wow | `$code_root_dir/dev/wow/my_wow/c#/my_web_wow/my_web_wow` | read only |
+| C# shared code (protocol, navigation, logging) | `$code_root_dir/dev/wow/my_wow/c#/my_web_wow/WowShared` | read only |
+| C# GLSL shaders (`<name>_vs.glsl`, `<name>_fs.glsl`) | `$code_root_dir/dev/wow/my_wow/my_web_wow_shaders/glsl` | read only |
+| Notes next to the shaders (e.g. `sky_fs_notes.md`) | `$code_root_dir/dev/wow/my_wow/my_web_wow_shaders` | read only |
 
-The C# code lives in its own git repository (`$code_root_dir/Code2/Wow/tools/my_wow`). **Never
+The C# code lives in its own git repository (`$code_root_dir/dev/wow/my_wow`). **Never
 modify, build-break, commit to or otherwise touch the C# repository** unless the user explicitly
 asks for it; it is the reference, not a target. Proposed C# fixes are described to the user (see
 "Bugs found along the way").
@@ -116,7 +116,7 @@ C# details to keep in mind:
 ### 1. Orient
 
 ```bash
-cd "$code_root_dir/Code2/Wow/tools/WebWoWViewer"
+cd "$code_root_dir/dev/wow/WebWoWViewer"
 git branch --show-current          # should be new-clean-ts
 git status --short                 # must be clean on both branches before starting
 git log --oneline -5 new-clean-ts

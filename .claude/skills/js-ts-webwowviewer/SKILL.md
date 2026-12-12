@@ -44,7 +44,7 @@ the `gfx` project; do not apply any of their rules here.
 
 Repository root (the directory holding `package.json`, `webpack.config.js` and `index.html`):
 
-`$code_root_dir/Code2/Wow/tools/WebWoWViewer`
+`$code_root_dir/dev/wow/WebWoWViewer`
 
 Source and target are the same tree. Every `src/application/angular/**/<name>.js` becomes
 `<name>.ts` in the **same directory, with the same base name**, and the `.js` file is removed with
@@ -185,7 +185,7 @@ Work out the current state from the tree itself - that is the authoritative answ
 deciding anything:
 
 ```bash
-cd "$code_root_dir/Code2/Wow/tools/WebWoWViewer"
+cd "$code_root_dir/dev/wow/WebWoWViewer"
 A=src/application/angular
 
 git branch --show-current                     # must be new-clean-ts, see "Branch"
